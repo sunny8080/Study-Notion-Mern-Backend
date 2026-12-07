@@ -10,9 +10,9 @@
 >
 > #### Backend GitHub Repo - [Click Here](https://github.com/sunny8080/Study-Notion-Mern-Backend)
 >
-> #### Frontend Live at - [https://studynotionsunny8080.site](https://studynotionsunny8080.site)
+> #### Frontend Live at - [https://studynotion-sunny8080.vercel.app/](https://studynotion-sunny8080.vercel.app/)
 >
-> #### Backend Live at - [https://api.studynotionsunny8080.site](https://api.studynotionsunny8080.site)
+> #### Backend Live at - [https://studynotion-sunny8080-backend.vercel.app](https://studynotion-sunny8080-backend.vercel.app)
 
 ## Usage
 
